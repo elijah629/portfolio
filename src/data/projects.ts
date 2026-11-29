@@ -52,6 +52,18 @@ export const projects: Record<
       date: new Date("July 3 2026"),
     },
     {
+      slug: "classroom-mcp",
+      title: "Google Classroom MCP",
+      description:
+        "I built a Google Classroom MCP so an agent can answer what’s due, what I’ve turned in, and where the original files are. The important bit: if a course couldn’t be checked, the tool says so instead of telling me I have nothing due.",
+      technologies: ["TypeScript", "Next.js", "Google OAuth", "MCP"],
+      link: {
+        github: "https://github.com/elijah629/classroom-mcp",
+      },
+      tags: ["developer-tools", "education"],
+      date: new Date("October 12 2026"),
+    },
+    {
       slug: "flavortown-catppuccin",
       title: "Flavortown Catppuccin",
       description: "Catppuccin theme for hackclub/flavortown!",
@@ -129,6 +141,18 @@ export const projects: Record<
       },
       tags: ["web-app", "school"],
       date: new Date("Feb 28 2025"),
+    },
+    {
+      slug: "mla9-citation-machine",
+      title: "MLA9 Citation Machine",
+      description:
+        "Paste a URL, get an MLA 9 citation. I ported my old citation tool to Next.js and made it compare metadata from several sources. The model only steps in when those sources disagree.",
+      technologies: ["TypeScript", "Next.js", "AI SDK"],
+      link: {
+        github: "https://github.com/elijah629/citation",
+      },
+      tags: ["utilities", "web-app"],
+      date: new Date("December 18 2025"),
     },
   ],
   hardware: [
