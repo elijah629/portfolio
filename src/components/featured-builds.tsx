@@ -166,6 +166,40 @@ export function FeaturedBuilds() {
             </div>
           </div>
         </article>
+
+        <article
+          className="mt-8 rounded-xl border bg-secondary/20 p-6 md:p-10"
+          id="override"
+        >
+          <p className="font-mono text-sm text-primary">
+            V5RC 28002A · 2026–2027
+          </p>
+          <h3 className="mt-2 text-4xl font-bold">Override + Ozton</h3>
+          <div className="mt-6 grid gap-8 md:grid-cols-2">
+            <div>
+              <h4 className="text-xl font-semibold">Override: the robot</h4>
+              <p className="mt-3 leading-7 text-muted-foreground">
+                I do CAD and programming for our competition robot. One of our
+                problems was picking up the same game piece off the floor and
+                against a wall. I redesigned the top plastic on the intake and
+                worked on the pivot so we could do both with the same mechanism.
+              </p>
+            </div>
+            <div>
+              <h4 className="text-xl font-semibold">Ozton: the Rust library</h4>
+              <p className="mt-3 leading-7 text-muted-foreground">
+                I built Ozton so I could change how the robot follows a path
+                without rewriting every autonomous routine. Now I can chain
+                paths, estimate where the robot is from its sensors, and log
+                what actually happened when a run looks better in sim than it
+                does on the field.
+              </p>
+            </div>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <LinkButton href={site.robotEvents}>Competition results</LinkButton>
+          </div>
+        </article>
       </div>
     </section>
   );

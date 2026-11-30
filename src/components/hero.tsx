@@ -33,7 +33,7 @@ export function Hero() {
         </p>
         <div className="flex md:flex-row flex-col gap-3 pt-2">
           <Button className="md:w-max w-full text-lg" size="lg" asChild>
-            <Link href="#work">
+            <Link href="#featured-builds">
               See engineering work
               <ArrowDown />
             </Link>

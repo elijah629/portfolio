@@ -24,24 +24,24 @@ function formatDate(d: Date) {
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <Card className="h-full items-center justify-center overflow-hidden @2xl:flex-row">
+    <Card className="h-full overflow-hidden">
       {project.image && (
-        <div className="w-full shrink-0 overflow-hidden px-6 @sm:w-max @2xl:pr-0">
+        <div className="w-full overflow-hidden px-6">
           <Image
             src={project.image}
             width={project.image.width}
             alt={project.imageAlt ?? `${project.title} project image`}
-            className="mx-auto aspect-video w-sm rounded-xl border bg-secondary/30 object-contain"
+            className="aspect-video w-full rounded-xl border bg-secondary/30 object-contain"
           />
         </div>
       )}
-      <div className="flex flex-col gap-4">
+      <div className="flex min-w-0 flex-1 flex-col gap-4">
         <CardHeader>
           <CardTitle>
             <Button
               variant="link"
               size="lg"
-              className="px-0! text-lg @2xl:text-xl"
+              className="h-auto whitespace-normal px-0! text-left text-lg"
               asChild
             >
               <Link
@@ -50,7 +50,10 @@ export function ProjectCard({ project }: { project: Project }) {
                 rel="noopener noreferrer"
               >
                 {project.title}
-                <ExternalLink className="size-4 opacity-80" />
+                <ExternalLink
+                  aria-hidden="true"
+                  className="size-4 shrink-0 opacity-80"
+                />
               </Link>
             </Button>
           </CardTitle>
@@ -82,9 +85,10 @@ export function ProjectCard({ project }: { project: Project }) {
             ))}
           </div>
         </CardContent>
-        <CardFooter className="flex items-center gap-3">
+        <CardFooter className="mt-auto flex flex-wrap items-center gap-3">
           <Button variant="outline" size="icon-lg" asChild>
             <Link
+              aria-label={`GitHub repository for ${project.title}`}
               href={project.link.github}
               target="_blank"
               rel="noopener noreferrer"
@@ -102,7 +106,10 @@ export function ProjectCard({ project }: { project: Project }) {
                 className="inline-flex items-center gap-2 text-sm font-medium"
               >
                 Live Demo
-                <ExternalLink className="size-4 opacity-80" />
+                <ExternalLink
+                  aria-hidden="true"
+                  className="size-4 shrink-0 opacity-80"
+                />
               </Link>
             </Button>
           )}
