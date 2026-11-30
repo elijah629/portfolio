@@ -10,12 +10,13 @@ export function PrintResumeButton() {
         aria-label="Print résumé or save as PDF"
         className="rounded-full"
         onClick={() => window.print()}
-        size="icon-lg"
+        size="sm"
         title="Print résumé / Save as PDF"
         type="button"
         variant="outline"
       >
-        <FileDown data-icon="inline-start" />
+        <FileDown aria-hidden="true" data-icon="inline-start" />
+        Résumé
       </Button>
     </div>
   );

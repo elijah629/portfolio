@@ -1,10 +1,13 @@
 {
   "identity": {
     "name": "Eli Özcan",
-    "headline": "Robotics, Mechatronics & Software Engineering",
-    "location": "Bakersfield, California",
+    "headline": "Student Engineer | Robotics & Embedded Software",
+    "location": "Bakersfield, CA",
     "links": [
-      { "label": "eli.best", "href": "https://eli.best" },
+      {
+        "label": "eli.best",
+        "href": "https://eli.best"
+      },
       {
         "label": "github.com/elijah629",
         "href": "https://github.com/elijah629"
@@ -12,34 +15,26 @@
       {
         "label": "Stardance build logs",
         "href": "https://stardance.hackclub.com/@eli_ozcan"
-      },
-      {
-        "label": "V5RC 28002A",
-        "href": "https://events.vex.com/teams/V5RC/28002A"
       }
     ]
   },
-  "summary": "Student engineer with experience in competitive robotics, CAD, additive manufacturing, embedded systems, Rust, TypeScript, and machine learning. I have worked with VEX V5 systems from design and programming through fabrication, testing, and technical documentation.",
+  "summary": "I design mechanisms in CAD, write robot controls in Rust, and test both on the field. I lead Garces Robotics and document what changed between builds.",
   "skills": [
     {
-      "category": "Robotics & hardware",
+      "category": "Robotics",
       "items": [
         "VEX V5",
         "vexide",
-        "controls",
-        "mechanism design",
-        "prototyping",
-        "embedded systems"
+        "motion control",
+        "sensor integration"
       ]
     },
     {
       "category": "CAD & fabrication",
       "items": [
-        "Autodesk Inventor",
+        "Onshape",
+        "Inventor",
         "Fusion 360",
-        "3D modeling",
-        "Bambu Studio",
-        "OrcaSlicer",
         "3D printing"
       ]
     },
@@ -47,44 +42,30 @@
       "category": "Software",
       "items": [
         "Rust",
-        "C/C++",
         "TypeScript",
-        "Next.js",
-        "React",
         "Python",
-        "NixOS",
         "Git"
       ]
     }
   ],
   "experience": [
     {
+      "role": "Captain & Programmer",
+      "organization": "Garces Rambotics · V5RC 28002A",
+      "period": "2026–2027",
+      "href": "https://events.vex.com/teams/V5RC/28002A",
+      "bullets": [
+        "Redesigned the intake’s top plate and refined the pivot so one mechanism could collect game pieces from the floor or against a wall.",
+        "Built Ozton, a Rust library for chaining autonomous paths, estimating robot position from sensor data, and logging field tests."
+      ]
+    },
+    {
       "role": "President & Treasurer",
       "organization": "Garces Robotics",
       "period": "Current",
       "href": "https://garces.org/v1/SubjectContent.aspx?SubjectId=9",
       "bullets": [
-        "Helped expand the robotics program from approximately 12 students across two teams to 24 students across four teams.",
-        "Oversee organizational planning, finances, resources, and technical programs while helping newer members become independent builders."
-      ]
-    },
-    {
-      "role": "Vice President",
-      "organization": "Garces Chess Club",
-      "period": "Current",
-      "href": "https://garces.org/",
-      "bullets": [
-        "Help lead club operations and build a stronger competitive, analytical chess community at Garces."
-      ]
-    },
-    {
-      "role": "Captain & Programmer",
-      "organization": "Garces Rambotics · V5RC 28002A",
-      "period": "2026–2027 Override season",
-      "href": "https://events.vex.com/teams/V5RC/28002A",
-      "bullets": [
-        "Direct technical planning, robot software, design review, build coordination, and engineering documentation.",
-        "Support member development in mechanism design, construction, testing, and debugging."
+        "Helped grow the program from 12 students on two teams to 24 on four. Manage the budget and equipment, and teach newer members how to build and debug mechanisms."
       ]
     },
     {
@@ -93,8 +74,7 @@
       "period": "2025–2026",
       "href": "https://events.vex.com/teams/V5RC/28001A",
       "bullets": [
-        "Programmed and designed the competition robot; supported teammates with mechanism development and construction.",
-        "Developed season software in Rust with vexide and maintained team code through the GMHS Robotics organization."
+        "Built an autonomous route recorder in Rust with vexide so the robot could replay drive inputs during competition."
       ]
     },
     {
@@ -103,56 +83,37 @@
       "period": "Current",
       "href": "https://garces.org/v1/SubjectContent.aspx?SubjectId=9",
       "bullets": [
-        "Manage slicing, print setup, troubleshooting, and repeatable part production for engineering work.",
-        "Use Autodesk Inventor, Fusion 360, Bambu Studio, and OrcaSlicer across design and fabrication."
-      ]
-    },
-    {
-      "role": "Cadet Airman (C/Amn)",
-      "organization": "Civil Air Patrol",
-      "period": "Current",
-      "href": "https://www.gocivilairpatrol.com/programs/cadets",
-      "bullets": [
-        "Develop aviation knowledge, service, discipline, and leadership through the cadet program."
+        "Prepare print jobs, troubleshoot failed prints, and produce parts for engineering projects."
       ]
     }
   ],
   "projects": [
     {
       "name": "The Chair",
-      "label": "Stardance Super Star project",
+      "label": "Mechatronics · Hack Club Stardance",
       "href": "https://stardance.hackclub.com/projects/4170",
-      "details": "Built a rideable VEX V5 chair with an eight-motor differential drivetrain, custom CAD/3D-printed mounts, three-Brain serial networking, calibrated rotation-sensor throttle and steering, live diagnostics, and fault-safe controls. Reached reliable rider testing across 12 public devlogs and 34 logged hours."
+      "details": "Turned a classroom chair into a rideable VEX V5 vehicle with eight drive motors, custom 3D-printed mounts, and three V5 Brains linked over serial. Added calibrated steering, throttle, and fault handling. Documented the build in 12 public devlogs."
     },
     {
       "name": "vexID",
-      "label": "ML + iOS + VEX inventory",
+      "label": "iOS · Computer vision",
       "href": "https://stardance.hackclub.com/projects/4161",
-      "details": "ML-assisted VEX V5 parts identification system documented across 4 devlogs and 12 logged hours. Fused LiDAR depth with repaired AR meshes, locked AprilTags through multi-view mesh raycasts, and built a Metal GPU backend for faster detection with a CPU fallback."
+      "details": "Built a VEX parts inventory app that combines LiDAR depth with AR meshes. Wrote a Metal GPU backend for AprilTag detection with a CPU fallback."
     },
     {
       "name": "sonai",
-      "label": "Rust/WASM text classifier",
+      "label": "Rust · WebAssembly",
       "href": "https://github.com/elijah629/sonai",
-      "details": "Built a compact feature-based AI text detector in Rust, made training reproducible with seeded randomness, automated data download and model rebuilds, compiled inference to WASM, and published the crate."
-    },
-    {
-      "name": "Flavortown contributions",
-      "label": "Hack Club open source",
-      "href": "https://github.com/hackclub/flavortown/pulls?q=is%3Apr+author%3Aelijah629",
-      "details": "Four merged pull requests covering devlog API routes and views, pagination fixes, API rate limits, and vector icon work; also built and maintains a Catppuccin userstyle."
+      "details": "Built a feature-based AI text classifier in Rust. Made training reproducible with seeded randomness and compiled inference to WebAssembly."
     }
   ],
   "achievements": [
-    "1st Place, Cognitive Science — California Science & Engineering Fair, Junior Division (Unraveling AI).",
-    "1st Place, Cognitive Science — Kern County Regional Science Fair; advanced through state competition.",
-    "Hack Club Summer of Making — 8 shipped projects, 107 public devlogs, 490h 31m logged.",
-    "Stack Overflow — 11 answers, 6 questions, and 104k people reached."
+    "1st place in Cognitive Science (Junior Division), 2025 California Science & Engineering Fair. Co-authored “Unraveling AI.”"
   ],
   "education": {
     "school": "Garces Memorial High School",
     "period": "Class of 2029",
-    "location": "Bakersfield, California",
-    "focus": "Engineering, robotics, CAD, fabrication, computer science, and technical documentation."
+    "location": "Bakersfield, CA",
+    "focus": "Principles of Engineering (PLTW)"
   }
 }

@@ -186,7 +186,7 @@
 @media print {
   @page {
     size: letter;
-    margin: 0;
+    margin: 0.46in 0.55in;
   }
 
   .screen-portfolio,
@@ -199,28 +199,16 @@
     background: #fff;
     color: #000;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 8.5pt;
-    line-height: 1.28;
+    font-size: 10.5pt;
+    line-height: 1.24;
   }
 
   .print-resume {
     display: block;
     width: 100%;
     max-width: none;
-    min-height: 11in;
     box-sizing: border-box;
-    padding: 0.42in 0.48in;
     color: #000;
-  }
-
-  .resume-page {
-    box-sizing: border-box;
-    min-height: 10.16in;
-    break-after: page;
-  }
-
-  .resume-page:last-child {
-    break-after: auto;
   }
 
   .print-resume a {
@@ -230,17 +218,7 @@
 
   .resume-header {
     border-bottom: 1.5pt solid #000;
-    padding-bottom: 8pt;
-  }
-
-  .resume-page-header {
-    border-bottom: 1.5pt solid #000;
-    margin: 0 0 10pt;
-    padding: 0 0 5pt;
-    font-size: 13pt;
-    font-weight: 800;
-    letter-spacing: 0.5pt;
-    text-transform: uppercase;
+    padding-bottom: 6pt;
   }
 
   .resume-header h1 {
@@ -263,17 +241,20 @@
     flex-wrap: wrap;
     gap: 2pt 10pt;
     margin: 0;
-    font-size: 8pt;
+    font-size: 9.5pt;
   }
 
   .resume-contact > *:not(:last-child)::after {
     content: " ·";
   }
 
+  .resume-summary {
+    margin: 6pt 0 0;
+  }
+
   .resume-section {
     border-bottom: 0.75pt solid #222;
     padding: 6pt 0;
-    break-inside: avoid;
   }
 
   .resume-section > h2 {
@@ -282,6 +263,7 @@
     font-weight: 800;
     letter-spacing: 1.15pt;
     text-transform: uppercase;
+    break-after: avoid;
   }
 
   .resume-section h3,
@@ -315,7 +297,7 @@
 
   .resume-entries {
     display: grid;
-    gap: 9pt;
+    gap: 6pt;
   }
 
   .resume-entry {
@@ -331,23 +313,24 @@
 
   .resume-entry-heading h3 {
     margin: 0;
-    font-size: 9pt;
+    font-size: 10.5pt;
+    font-weight: 700;
     line-height: 1.2;
   }
 
   .resume-entry-heading > strong {
     flex: none;
-    font-size: 7.5pt;
+    font-size: 9pt;
     text-align: right;
   }
 
   .resume-entry-heading a {
-    font-size: 8pt;
+    font-size: 9.5pt;
     font-weight: 700;
   }
 
   .resume-entry-heading p {
-    font-size: 8pt;
+    font-size: 9.5pt;
     font-weight: 700;
   }
 
@@ -357,7 +340,7 @@
 
   .resume-project-list {
     display: grid;
-    gap: 9pt;
+    gap: 6pt;
   }
 
   .resume-project {
@@ -366,7 +349,8 @@
 
   .resume-project h3 {
     margin: 0 0 1.5pt;
-    font-size: 9pt;
+    font-size: 10.5pt;
+    font-weight: 700;
   }
 
   .resume-project h3 span {
@@ -380,7 +364,7 @@
   .resume-skills > *,
   .resume-entry,
   .resume-project,
-  .resume-page > * {
+  .print-resume > * {
     min-width: 0;
     overflow-wrap: anywhere;
   }
