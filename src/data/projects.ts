@@ -270,6 +270,18 @@ export const projects: Record<
   ],
   ml: [
     {
+      slug: "diffmath-rust",
+      title: "DiffMath in Rust",
+      description:
+        "Type LaTeX, get pen strokes you can draw as an SVG. I ported the DiffMath handwriting pipeline to Rust and set up training on an AMD GPU with ROCm.",
+      technologies: ["Rust", "ROCm", "LibTorch", "Diffusion models"],
+      link: {
+        github: "https://github.com/elijah629/notability-skill",
+      },
+      tags: ["handwriting", "machine-learning"],
+      date: new Date("November 30 2026"),
+    },
+    {
       slug: "sonai",
       title: "sonai",
       description:
