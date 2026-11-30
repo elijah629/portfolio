@@ -16,8 +16,8 @@ export const site = {
   flavortown: "https://flavortown.hackclub.com/",
   flavortownContributions:
     "https://github.com/hackclub/flavortown/pulls?q=is%3Apr+author%3Aelijah629",
-  robotEvents: "https://www.robotevents.com/teams/V5RC/28002A",
-  previousRobotEvents: "https://www.robotevents.com/teams/V5RC/28001A",
+  robotEvents: "https://events.vex.com/teams/V5RC/28002A",
+  previousRobotEvents: "https://events.vex.com/teams/V5RC/28001A",
   garces: "https://garces.org/",
   garcesEngineering: "https://garces.org/v1/SubjectContent.aspx?SubjectId=9",
   civilAirPatrol: "https://www.gocivilairpatrol.com/programs/cadets",
@@ -75,8 +75,8 @@ export const site = {
     "https://summer.hackclub.com/users/11144",
     "https://stardance.hackclub.com/@eli_ozcan",
     "https://stackoverflow.com/users/14512356/eli-ozcan",
-    "https://www.robotevents.com/teams/V5RC/28002A",
-    "https://www.robotevents.com/teams/V5RC/28001A",
+    "https://events.vex.com/teams/V5RC/28002A",
+    "https://events.vex.com/teams/V5RC/28001A",
     "https://hackclub.com/",
   ],
 } as const;
