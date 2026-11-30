@@ -15,7 +15,7 @@
       },
       {
         "label": "V5RC 28002A",
-        "href": "https://www.robotevents.com/teams/V5RC/28002A"
+        "href": "https://events.vex.com/teams/V5RC/28002A"
       }
     ]
   },
@@ -81,7 +81,7 @@
       "role": "Captain & Programmer",
       "organization": "Garces Rambotics · V5RC 28002A",
       "period": "2026–2027 Override season",
-      "href": "https://www.robotevents.com/teams/V5RC/28002A",
+      "href": "https://events.vex.com/teams/V5RC/28002A",
       "bullets": [
         "Direct technical planning, robot software, design review, build coordination, and engineering documentation.",
         "Support member development in mechanism design, construction, testing, and debugging."
@@ -91,7 +91,7 @@
       "role": "Captain & Programmer",
       "organization": "Garces Rambotics · V5RC 28001A",
       "period": "2025–2026",
-      "href": "https://www.robotevents.com/teams/V5RC/28001A",
+      "href": "https://events.vex.com/teams/V5RC/28001A",
       "bullets": [
         "Programmed and designed the competition robot; supported teammates with mechanism development and construction.",
         "Developed season software in Rust with vexide and maintained team code through the GMHS Robotics organization."
