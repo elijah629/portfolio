@@ -7,7 +7,7 @@ const strengths = [
   {
     title: "Robotics lead",
     description:
-      "I have worked with VEX V5 software, robot design, and technical reviews while helping Garces Robotics grow from two teams and about 12 students to four teams and 24 members.",
+      "I have worked with VEX V5 software, robot design, and technical reviews while helping Garces Robotics grow from two teams and 12 students to five teams and 35 members.",
     icon: Bot,
   },
   {

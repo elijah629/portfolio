@@ -20,7 +20,7 @@ const records = [
   {
     label: "Garces Robotics",
     title: "President and treasurer",
-    text: "I helped expand the program from two teams and about 12 students to four teams and 24 members. I now help organize the people, budget, equipment, and technical support needed to give more students room to build and learn.",
+    text: "I helped expand the program from two teams and 12 students to five teams and 35 members. I now help organize the people, budget, equipment, and technical support needed to give more students room to build and learn.",
     href: site.roboticsGithub,
     link: "Robotics organization",
   },

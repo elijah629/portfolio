@@ -73,8 +73,8 @@ export function PersonalStatement() {
             </p>
             <p>
               Robotics has also shown me that I learn better when I teach. I
-              helped our program grow from two teams and about 12 students to
-              four teams and 24 members, which meant spending more time
+              helped our program grow from two teams and 12 students to five
+              teams and 35 members, which meant spending more time
               explaining mechanisms, debugging with newer builders, and making
               room for other people to try things themselves. Helping can take
               time away from my own work, but it also forces me to understand
