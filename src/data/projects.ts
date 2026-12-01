@@ -211,6 +211,18 @@ export const projects: Record<
   ],
   systems: [
     {
+      slug: "notability-agentic-sync",
+      title: "Notability Agentic Sync",
+      description:
+        "I wanted to keep my editable Notability files and still be able to search what I wrote and recorded. I built a macOS service that takes iPad backups, keeps the original notes, and makes annotated PDFs and timestamped transcripts locally.",
+      technologies: ["Rust", "macOS", "WebDAV", "On-device transcription"],
+      link: {
+        github: "https://github.com/elijah629/notability-agentic-sync",
+      },
+      tags: ["handwriting", "automation"],
+      date: new Date("November 30 2026"),
+    },
+    {
       slug: "musee",
       title: "musee",
       description:
