@@ -37,6 +37,19 @@ export const projects: Record<
 > = {
   web: [
     {
+      slug: "inferno",
+      title: "Inferno",
+      description:
+        "I built an illustrated reader for Dante’s Inferno. All 34 cantos pair Mandelbaum’s verse with a plain-English retelling. The notes wait until after the reveal.",
+      technologies: ["TypeScript", "Next.js"],
+      link: {
+        github: "https://github.com/elijah629/inferno",
+        live: "https://inferno.eli.best",
+      },
+      tags: ["web-app", "reading"],
+      date: new Date("December 1 2026"),
+    },
+    {
       slug: "mogged",
       title: "mogged",
       description:
