@@ -132,7 +132,8 @@ export const projects: Record<
     {
       slug: "facts",
       title: "Facts",
-      description: "factsmgt custom frontend thingy",
+      description:
+        "I built a custom frontend for FACTS that keeps a grade history instead of replacing the last report. It saves the last observed grades for each term and lets you look back at what changed across terms and school years.",
       image: facts,
       technologies: ["Next.js", "Shadcn", "TailwindCSS"],
       link: {
