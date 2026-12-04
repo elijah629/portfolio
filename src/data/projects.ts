@@ -1,1 +1,325 @@
-aW1wb3J0IHR5cGUgeyBTdGF0aWNJbWFnZURhdGEgfSBmcm9tICJuZXh0L2ltYWdlIjsKaW1wb3J0IGVzcDMyR3B0IGZyb20gIi4uL2ltYWdlcy9lc3AzMi1ncHQtcHJldmlldy5wbmciOwppbXBvcnQgZmFjdHMgZnJvbSAiLi4vaW1hZ2VzL2ZhY3RzLnBuZyI7CmltcG9ydCBmbGF2b3J0b3duQ2F0cHB1Y2luIGZyb20gIi4uL2ltYWdlcy9mbGF2b3J0b3duLWNhdHBwdWNjaW4ucG5nIjsKaW1wb3J0IGZsaXBweSBmcm9tICIuLi9pbWFnZXMvZmxpcHB5LnBuZyI7CmltcG9ydCBoYWNrYWlGcm9udGVuZCBmcm9tICIuLi9pbWFnZXMvaGFja2FpLWZyb250ZW5kLnBuZyI7CmltcG9ydCBqYW1yZiBmcm9tICIuLi9pbWFnZXMvamFtcmYtcHJldmlldy5wbmciOwppbXBvcnQgbW9nZ2VkIGZyb20gIi4uL2ltYWdlcy9tb2dnZWQud2VicCI7CmltcG9ydCBtdXNlZSBmcm9tICIuLi9pbWFnZXMvbXVzZWUucG5nIjsKaW1wb3J0IG5peG9zIGZyb20gIi4uL2ltYWdlcy9uaXhvcy5wbmciOwppbXBvcnQgcHZiYyBmcm9tICIuLi9pbWFnZXMvcHZiYy5wbmciOwppbXBvcnQgcmVkZGl0bGFuZyBmcm9tICIuLi9pbWFnZXMvcmVkZGl0bGFuZy5wbmciOwppbXBvcnQgc29uYWkgZnJvbSAiLi4vaW1hZ2VzL3NvbmFpLnBuZyI7CmltcG9ydCB0aGVDaGFpciBmcm9tICIuLi9pbWFnZXMvdGhlLWNoYWlyLnBuZyI7CmltcG9ydCB0b3VjYU52aW0gZnJvbSAiLi4vaW1hZ2VzL3RvdWNhLW52aW0ucG5nIjsKaW1wb3J0IHR0ZnUgZnJvbSAiLi4vaW1hZ2VzL3R0ZnUucG5nIjsKaW1wb3J0IHdlYjIwNTAgZnJvbSAiLi4vaW1hZ2VzL3dlYjIwNTAucG5nIjsKCmV4cG9ydCBpbnRlcmZhY2UgUHJvamVjdCB7CiAgc2x1Zzogc3RyaW5nOwogIHRpdGxlOiBzdHJpbmc7CiAgZGVzY3JpcHRpb246IHN0cmluZzsKICBpbWFnZT86IFN0YXRpY0ltYWdlRGF0YTsKICBpbWFnZUFsdD86IHN0cmluZzsKICB0ZWNobm9sb2dpZXM6IHN0cmluZ1tdOwogIGxpbms6IHsKICAgIGdpdGh1Yjogc3RyaW5nOwogICAgbGl2ZT86IHN0cmluZzsKICB9OwogIHRhZ3M6IHN0cmluZ1tdOwogIGRhdGU6IERhdGU7Cn0KCmV4cG9ydCBjb25zdCBwcm9qZWN0czogUmVjb3JkPAogICJ3ZWIiIHwgImhhcmR3YXJlIiB8ICJtbCIgfCAic3lzdGVtcyIgfCAibml4IiwKICBQcm9qZWN0W10KPiA9IHsKICB3ZWI6IFsKICAgIHsKICAgICAgc2x1ZzogImluZmVybm8iLAogICAgICB0aXRsZTogIkluZmVybm8iLAogICAgICBkZXNjcmlwdGlvbjoKICAgICAgICAiSSBidWlsdCBhbiBpbGx1c3RyYXRlZCByZWFkZXIgZm9yIERhbnRl4oCZcyBJbmZlcm5vLiBBbGwgMzQgY2FudG9zIHBhaXIgTWFuZGVsYmF1beKAmXMgdmVyc2Ugd2l0aCBhIHBsYWluLUVuZ2xpc2ggcmV0ZWxsaW5nLiBUaGUgbm90ZXMgd2FpdCB1bnRpbCBhZnRlciB0aGUgcmV2ZWFsLiIsCiAgICAgIHRlY2hub2xvZ2llczogWyJUeXBlU2NyaXB0IiwgIk5leHQuanMiXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2MjkvaW5mZXJubyIsCiAgICAgICAgbGl2ZTogImh0dHBzOi8vaW5mZXJuby5lbGkuYmVzdCIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsid2ViLWFwcCIsICJyZWFkaW5nIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJEZWNlbWJlciAxIDIwMjYiKSwKICAgIH0sCiAgICB7CiAgICAgIHNsdWc6ICJtb2dnZWQiLAogICAgICB0aXRsZTogIm1vZ2dlZCIsCiAgICAgIGRlc2NyaXB0aW9uOgogICAgICAgICJBIHByaXZhY3ktZmlyc3QsIG9uLWRldmljZSBmYWNpYWwgYW5hbHlzaXMgZXhwZXJpbWVudCBidWlsdCBmcm9tIHJldmVyc2UtZW5naW5lZXJlZCBPbW9nZ2xlIGFuZCBNb2d3YXJzIHNjb3JpbmcuIEEgY3VzdG9tIG11bHRpLXZpZXcgcGlwZWxpbmUgYWRkcyAzRCBmYWNlIHJlY29uc3RydWN0aW9uIGFuZCBza2luLXRleHR1cmUgbWV0cmljczsgU3RhcmRhbmNlIHJlY29yZHMgMTAgaG91cnMgYWNyb3NzIHR3byBkZXZsb2dzLiIsCiAgICAgIGltYWdlOiBtb2dnZWQsCiAgICAgIGltYWdlQWx0OiAiTW9nZ2VkIGZhY2UtYW5hbHlzaXMgaW50ZXJmYWNlIGZyb20gRWxpJ3MgU3RhcmRhbmNlIGRldmxvZyIsCiAgICAgIHRlY2hub2xvZ2llczogWyJUeXBlU2NyaXB0IiwgIk5leHQuanMiLCAiQ29tcHV0ZXIgdmlzaW9uIl0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZWxpamFoNjI5L21vZ2dlZCIsCiAgICAgICAgbGl2ZTogImh0dHBzOi8vc3RhcmRhbmNlLmhhY2tjbHViLmNvbS9wcm9qZWN0cy8yMjA5MCIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsicmV2ZXJzZS1lbmdpbmVlcmluZyIsICJzdGFyZGFuY2UiXSwKICAgICAgZGF0ZTogbmV3IERhdGUoIkp1bHkgMyAyMDI2IiksCiAgICB9LAogICAgewogICAgICBzbHVnOiAiY2xhc3Nyb29tLW1jcCIsCiAgICAgIHRpdGxlOiAiR29vZ2xlIENsYXNzcm9vbSBNQ1AiLAogICAgICBkZXNjcmlwdGlvbjoKICAgICAgICAiSSBidWlsdCBhIEdvb2dsZSBDbGFzc3Jvb20gTUNQIHNvIGFuIGFnZW50IGNhbiBhbnN3ZXIgd2hhdOKAmXMgZHVlLCB3aGF0IEnigJl2ZSB0dXJuZWQgaW4sIGFuZCB3aGVyZSB0aGUgb3JpZ2luYWwgZmlsZXMgYXJlLiBUaGUgaW1wb3J0YW50IGJpdDogaWYgYSBjb3Vyc2UgY291bGRu4oCZdCBiZSBjaGVja2VkLCB0aGUgdG9vbCBzYXlzIHNvIGluc3RlYWQgb2YgdGVsbGluZyBtZSBJIGhhdmUgbm90aGluZyBkdWUuIiwKICAgICAgdGVjaG5vbG9naWVzOiBbIlR5cGVTY3JpcHQiLCAiTmV4dC5qcyIsICJHb29nbGUgT0F1dGgiLCAiTUNQIl0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZWxpamFoNjI5L2NsYXNzcm9vbS1tY3AiLAogICAgICB9LAogICAgICB0YWdzOiBbImRldmVsb3Blci10b29scyIsICJlZHVjYXRpb24iXSwKICAgICAgZGF0ZTogbmV3IERhdGUoIk9jdG9iZXIgMTIgMjAyNiIpLAogICAgfSwKICAgIHsKICAgICAgc2x1ZzogImZsYXZvcnRvd24tY2F0cHB1Y2NpbiIsCiAgICAgIHRpdGxlOiAiRmxhdm9ydG93biBDYXRwcHVjY2luIiwKICAgICAgZGVzY3JpcHRpb246ICJDYXRwcHVjY2luIHRoZW1lIGZvciBoYWNrY2x1Yi9mbGF2b3J0b3duISIsCiAgICAgIGltYWdlOiBmbGF2b3J0b3duQ2F0cHB1Y2luLAogICAgICB0ZWNobm9sb2dpZXM6IFsibGVzcyIsICJjc3MiXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2MjkvZmxhdm9ydG93bi1jYXRwcHVjY2luIiwKICAgICAgICBsaXZlOiAiaHR0cHM6Ly91c2Vyc3R5bGVzLndvcmxkL3N0eWxlLzI1NzQ0L2ZsYXZvcnRvd24tY2F0cHB1Y2NpbiIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsidXNlcnN0eWxlIiwgImhhY2tjbHViIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJEZWNlbWJlciAyMiAyMDI1IiksCiAgICB9LAogICAgewogICAgICBzbHVnOiAiaGFja2FpLWZyb250ZW5kIiwKICAgICAgdGl0bGU6ICJIYWNrQUkgRnJvbnRlbmQiLAogICAgICBkZXNjcmlwdGlvbjogIkJZT0sgQ2hhdCBGcm9udGVuZCBmb3IgaGFja2NsdWIvYWkiLAogICAgICBpbWFnZTogaGFja2FpRnJvbnRlbmQsCiAgICAgIHRlY2hub2xvZ2llczogWyJMTE1zIiwgIkhhY2tjbHViIiwgIk5leHQuSlMiXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2MjkvaGFja2FpLWZyb250ZW5kIiwKICAgICAgICBsaXZlOiAiaHR0cHM6Ly9haS5lbGkuYmVzdCIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsiYWkiLCAiaGFja2NsdWIiLCAiZnJvbnRlbmQiXSwKICAgICAgZGF0ZTogbmV3IERhdGUoIk5vdmVtYmVyIDIzIDIwMjUiKSwKICAgIH0sCiAgICB7CiAgICAgIHNsdWc6ICJ3ZWIyMDUwIiwKICAgICAgdGl0bGU6ICJ3ZWIyMDUwIiwKICAgICAgZGVzY3JpcHRpb246ICJUaGUgaW50ZXJuZXQsIGV4Y2VwdCBldmVyeXRoaW5nIHdhcyB2aWJlY29kZWQuIiwKICAgICAgaW1hZ2U6IHdlYjIwNTAsCiAgICAgIHRlY2hub2xvZ2llczogWyJSdXN0IiwgIkxMTXMiLCAiSGFja2NsdWIiXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2Mjkvd2ViMjA1MCIsCiAgICAgICAgLy8gbGl2ZTogImh0dHBzOi8vYWkuZGluby5pY3UiLAogICAgICB9LAogICAgICB0YWdzOiBbImJhY2tlbmQiLCAic3RyZWFtaW5nIiwgImFpIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJBdWd1c3QgMjUgMjAyNSIpLAogICAgfSwKICAgIHsKICAgICAgc2x1ZzogInR0ZnUiLAogICAgICB0aXRsZTogIlRpYy1UYWMtRnVjay1Zb3UiLAogICAgICBkZXNjcmlwdGlvbjogIlRpYyBUYWMgVG9lLCBidXQgdGhlIEFJIGhhdGVzIHlvdSIsCiAgICAgIGltYWdlOiB0dGZ1LAogICAgICB0ZWNobm9sb2dpZXM6IFsiTmV4dC5qcyIsICJMTE1zIiwgIlRhaWx3aW5kQ1NTIl0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZWxpamFoNjI5L3RpYy10YWMtZnVjay15b3UiLAogICAgICAgIGxpdmU6ICJodHRwczovL3R0ZnUuZWxpLmJlc3QiLAogICAgICB9LAogICAgICB0YWdzOiBbIndlYi1nYW1lIiwgImJhbGF0cm8taW5zcGlyZWQiLCAiUHZFIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJKdW5lIDI5IDIwMjUiKSwKICAgIH0sCiAgICB7CiAgICAgIHNsdWc6ICJwdmJjIiwKICAgICAgdGl0bGU6ICJQVkJDIiwKICAgICAgZGVzY3JpcHRpb246CiAgICAgICAgJ3B2YmMsIG9yICJQYWdlIFZpZXcgQmFkZ2UgQ291bnRlciIgaXMgYSBsaXR0bGUgQVBJIHdoaWNoIGdpdmVzIGEgc2hpZWxkcy5pby1lc3EgYmFkZ2Ugd2l0aCBhIHBhZ2UgdmlldyBjb3VudCEnLAogICAgICBpbWFnZTogcHZiYywKICAgICAgdGVjaG5vbG9naWVzOiBbIlJ1c3QiLCAiU2VydmVyIiwgInNoaWVsZHMuaW8iXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2MjkvcHZiYyIsCiAgICAgICAgbGl2ZTogImh0dHBzOi8vcHZiYy5lbGkuYmVzdCIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsiYmFja2VuZCIsICJ1dGlsaXRpZXMiXSwKICAgICAgZGF0ZTogbmV3IERhdGUoIkF1Z3VzdCA3IDIwMjUiKSwKICAgIH0sCiAgICB7CiAgICAgIHNsdWc6ICJmYWN0cyIsCiAgICAgIHRpdGxlOiAiRmFjdHMiLAogICAgICBkZXNjcmlwdGlvbjoKICAgICAgICAiSSBidWlsdCBhIGN1c3RvbSBmcm9udGVuZCBmb3IgRkFDVFMgdGhhdCBrZWVwcyBhIGdyYWRlIGhpc3RvcnkgaW5zdGVhZCBvZiByZXBsYWNpbmcgdGhlIGxhc3QgcmVwb3J0LiBJdCBzYXZlcyB0aGUgbGFzdCBvYnNlcnZlZCBncmFkZXMgZm9yIGVhY2ggdGVybSBhbmQgbGV0cyB5b3UgbG9vayBiYWNrIGF0IHdoYXQgY2hhbmdlZCBhY3Jvc3MgdGVybXMgYW5kIHNjaG9vbCB5ZWFycy4iLAogICAgICBpbWFnZTogZmFjdHMsCiAgICAgIHRlY2hub2xvZ2llczogWyJOZXh0LmpzIiwgIlNoYWRjbiIsICJUYWlsd2luZENTUyJdLAogICAgICBsaW5rOiB7CiAgICAgICAgZ2l0aHViOiAiaHR0cHM6Ly9naXRodWIuY29tL2VsaWphaDYyOS9mYWN0cyIsCiAgICAgICAgbGl2ZTogImh0dHBzOi8vZmFjdHMuZWxpLmJlc3QiLAogICAgICB9LAogICAgICB0YWdzOiBbIndlYi1hcHAiLCAic2Nob29sIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJGZWIgMjggMjAyNSIpLAogICAgfSwKICAgIHsKICAgICAgc2x1ZzogIm1sYTktY2l0YXRpb24tbWFjaGluZSIsCiAgICAgIHRpdGxlOiAiTUxBOSBDaXRhdGlvbiBNYWNoaW5lIiwKICAgICAgZGVzY3JpcHRpb246CiAgICAgICAgIlBhc3RlIGEgVVJMLCBnZXQgYW4gTUxBIDkgY2l0YXRpb24uIEkgcG9ydGVkIG15IG9sZCBjaXRhdGlvbiB0b29sIHRvIE5leHQuanMgYW5kIG1hZGUgaXQgY29tcGFyZSBtZXRhZGF0YSBmcm9tIHNldmVyYWwgc291cmNlcy4gVGhlIG1vZGVsIG9ubHkgc3RlcHMgaW4gd2hlbiB0aG9zZSBzb3VyY2VzIGRpc2FncmVlLiIsCiAgICAgIHRlY2hub2xvZ2llczogWyJUeXBlU2NyaXB0IiwgIk5leHQuanMiLCAiQUkgU0RLIl0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZWxpamFoNjI5L2NpdGF0aW9uIiwKICAgICAgfSwKICAgICAgdGFnczogWyJ1dGlsaXRpZXMiLCAid2ViLWFwcCJdLAogICAgICBkYXRlOiBuZXcgRGF0ZSgiRGVjZW1iZXIgMTggMjAyNSIpLAogICAgfSwKICBdLAogIGhhcmR3YXJlOiBbCiAgICB7CiAgICAgIHNsdWc6ICJ0aGUtY2hhaXIiLAogICAgICB0aXRsZTogIlRoZSBDaGFpciIsCiAgICAgIGRlc2NyaXB0aW9uOgogICAgICAgICJBIHJpZGVhYmxlIFZFWCBWNSBjaGFpciB3aXRoIGFuIGVpZ2h0LW1vdG9yIGRpZmZlcmVudGlhbCBkcml2ZSwgY3VzdG9tIENBRCBtb3VudHMsIHRocmVlLUJyYWluIHNlcmlhbCBuZXR3b3JraW5nLCBjYWxpYnJhdGVkIHN0ZWVyaW5nIGFuZCB0aHJvdHRsZSwgbGl2ZSB0ZWxlbWV0cnksIGFuZCBmYXVsdC1zYWZlIGNvbnRyb2xzLiBUd2VsdmUgcHVibGljIGRldmxvZ3M7IDM0IGhvdXJzIGxvZ2dlZC4iLAogICAgICBpbWFnZTogdGhlQ2hhaXIsCiAgICAgIHRlY2hub2xvZ2llczogWyJWRVggVjUiLCAiQ0FEIiwgIjNEIHByaW50aW5nIiwgIkNvbnRyb2xzIl0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZ21ocy1yb2JvdGljcy90aGUtY2hhaXIiLAogICAgICAgIGxpdmU6ICJodHRwczovL3N0YXJkYW5jZS5oYWNrY2x1Yi5jb20vcHJvamVjdHMvNDE3MCIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsibWVjaGF0cm9uaWNzIiwgInN0YXJkYW5jZSIsICJzdXBlci1zdGFyIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJKdW5lIDIgMjAyNiIpLAogICAgfSwKICAgIHsKICAgICAgc2x1ZzogImZsaXBweSIsCiAgICAgIHRpdGxlOiAiRmxpcHB5IiwKICAgICAgZGVzY3JpcHRpb246ICJGbGlwcGVyIFplcm8gZmlybXdhcmUgYW5kIHJlbW90ZSBhcmNoaXZlIG1hbmFnZW1lbnQiLAogICAgICBpbWFnZTogZmxpcHB5LAogICAgICB0ZWNobm9sb2dpZXM6IFsiUnVzdCIsICJVU0IgQ0RDLVNlcmlhbCJdLAogICAgICBsaW5rOiB7CiAgICAgICAgZ2l0aHViOiAiaHR0cHM6Ly9naXRodWIuY29tL2VsaWphaDYyOS9mbGlwcHkiLAogICAgICB9LAogICAgICB0YWdzOiBbImRlc2t0b3AiLCAiZmxpcHBlci16ZXJvIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJKdW5lIDIyIDIwMjUiKSwKICAgIH0sCiAgICB7CiAgICAgIHNsdWc6ICJqYW1yZiIsCiAgICAgIHRpdGxlOiAiamFtUkYiLAogICAgICBkZXNjcmlwdGlvbjogIkNvbXBhY3QgU3ViLUdIeiBKYW1tZXIgZm9yIEZsaXBwZXIgWmVybyAiLAogICAgICBpbWFnZTogamFtcmYsCiAgICAgIGltYWdlQWx0OiAiR2l0SHViIHJlcG9zaXRvcnkgcHJldmlldyBmb3IgdGhlIGphbVJGIGhhcmR3YXJlIHByb2plY3QiLAogICAgICB0ZWNobm9sb2dpZXM6IFsiQyIsICJTdWItR0h6Il0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZWxpamFoNjI5L2phbXJmIiwKICAgICAgfSwKICAgICAgdGFnczogWyJqYW1taW5nIiwgImZsaXBwZXItemVybyJdLAogICAgICBkYXRlOiBuZXcgRGF0ZSgiQXByaWwgMTEgMjAyNSIpLAogICAgfSwKICAgIHsKICAgICAgc2x1ZzogImVzcDMyLWdwdCIsCiAgICAgIHRpdGxlOiAiRVNQMzItR1BUIiwKICAgICAgZGVzY3JpcHRpb246ICJBSSBvbiBhIFRJLTg0IENFIFBsdXMgY2FsY3VsYXRvciIsCiAgICAgIGltYWdlOiBlc3AzMkdwdCwKICAgICAgaW1hZ2VBbHQ6ICJHaXRIdWIgcmVwb3NpdG9yeSBwcmV2aWV3IGZvciBFU1AzMi1HUFQiLAogICAgICB0ZWNobm9sb2dpZXM6IFsiZXNwMzIiLCAiQysrIl0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZWxpamFoNjI5L2VzcDMyLWdwdCIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsiYWkiLCAiY29vbC1odyJdLAogICAgICBkYXRlOiBuZXcgRGF0ZSgiU2VwdGVtYmVyIDI1IDIwMjUiKSwKICAgIH0sCiAgXSwKICBzeXN0ZW1zOiBbCiAgICB7CiAgICAgIHNsdWc6ICJub3RhYmlsaXR5LWFnZW50aWMtc3luYyIsCiAgICAgIHRpdGxlOiAiTm90YWJpbGl0eSBNQ1AiLAogICAgICBkZXNjcmlwdGlvbjoKICAgICAgICAiSSB3YW50ZWQgdG8gc2VhcmNoIG15IE5vdGFiaWxpdHkgYmFja3VwcyB3aXRob3V0IGdpdmluZyB1cCB0aGUgb3JpZ2luYWwgZmlsZXMuIFRoZSByZXdyaXRlIHJlbmRlcnMgYW5kIHRyYW5zY3JpYmVzIG5vdGVzIGxvY2FsbHksIGFuZCBhZGRzIGFuIE1DUCBzZXJ2ZXIgdGhhdCBjYW4gdHVybiBFbmdsaXNoIGFuZCBMYVRlWCBpbnRvIGVkaXRhYmxlIHBlbiBzdHJva2VzLiIsCiAgICAgIHRlY2hub2xvZ2llczogWyJSdXN0IiwgIm1hY09TIiwgIldlYkRBViIsICJNQ1AiXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2Mjkvbm90YWJpbGl0eS1tY3AiLAogICAgICB9LAogICAgICB0YWdzOiBbImhhbmR3cml0aW5nIiwgImF1dG9tYXRpb24iXSwKICAgICAgZGF0ZTogbmV3IERhdGUoIk5vdmVtYmVyIDMwIDIwMjYiKSwKICAgIH0sCiAgICB7CiAgICAgIHNsdWc6ICJtdXNlZSIsCiAgICAgIHRpdGxlOiAibXVzZWUiLAogICAgICBkZXNjcmlwdGlvbjoKICAgICAgICAiUnVzdCBDTEkgZm9yIGhvbWUgbXVzaWMtc2VydmVyIG1hbmFnZW1lbnQgYW5kIGNsZWFudXA7IHRyYWNrZWQgYXMgYSBTdGFyZGFuY2UgcHJvamVjdC4iLAogICAgICBpbWFnZTogbXVzZWUsCiAgICAgIGltYWdlQWx0OiAiR2l0SHViIHJlcG9zaXRvcnkgcHJldmlldyBmb3IgdGhlIG11c2VlIG11c2ljIENMSSIsCiAgICAgIHRlY2hub2xvZ2llczogWyJSdXN0IiwgIkNMSSIsICJNdXNpYyBzZXJ2ZXIiXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2MjkvbXVzZWUiLAogICAgICAgIGxpdmU6ICJodHRwczovL3N0YXJkYW5jZS5oYWNrY2x1Yi5jb20vcHJvamVjdHMvMjIwODkiLAogICAgICB9LAogICAgICB0YWdzOiBbInN5c3RlbXMiLCAic3RhcmRhbmNlIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJBcHJpbCAyMiAyMDI2IiksCiAgICB9LAogICAgewogICAgICBzbHVnOiAicmVkZGl0bGFuZyIsCiAgICAgIHRpdGxlOiAiUmVkZGl0bGFuZyIsCiAgICAgIGRlc2NyaXB0aW9uOgogICAgICAgICJNZW1lIHByb2dyYW1taW5nIGxhbmd1YWdlIC8gTExWTSBjb21waWxlciBpbiBSdXN0LiBJIGFiYW5kb25lZCBpdCBmb3IgYSB5ZWFyIGJlY2F1c2UgbG9vcHMgaHVydCwgdGhlbiBjYW1lIGJhY2sgYW5kIG1hZGUgdGhlbSB3b3JrLiIsCiAgICAgIGltYWdlOiByZWRkaXRsYW5nLAogICAgICBpbWFnZUFsdDogIlJlZGRpdGxhbmcgcHJvZ3JhbW1pbmcgbGFuZ3VhZ2UgbG9nbyIsCiAgICAgIHRlY2hub2xvZ2llczogWyJSdXN0IiwgIkxMVk0iLCAiQ29tcGlsZXIiXSwKICAgICAgbGluazogewogICAgICAgIGdpdGh1YjogImh0dHBzOi8vZ2l0aHViLmNvbS9lbGlqYWg2MjkvcmVkZGl0bGFuZyIsCiAgICAgIH0sCiAgICAgIHRhZ3M6IFsiY29tcGlsZXIiLCAibGFuZ3VhZ2UiLCAicnVzdCJdLAogICAgICBkYXRlOiBuZXcgRGF0ZSgiTWF5IDIgMjAyNiIpLAogICAgfSwKICBdLAogIG5peDogWwogICAgewogICAgICBzbHVnOiAibml4LWNvbmZpZyIsCiAgICAgIHRpdGxlOiAiTml4T1MgQ29uZmlndXJhdGlvbiIsCiAgICAgIGRlc2NyaXB0aW9uOiAibXkgbml4IGNvbmZpZy4gaHlwZShyKT8iLAogICAgICBpbWFnZTogbml4b3MsCiAgICAgIGltYWdlQWx0OiAiT2ZmaWNpYWwgTml4T1Mgc25vd2ZsYWtlIGxvZ28iLAogICAgICB0ZWNobm9sb2dpZXM6IFsiTml4Il0sCiAgICAgIGxpbms6IHsKICAgICAgICBnaXRodWI6ICJodHRwczovL2dpdGh1Yi5jb20vZWxpamFoNjI5L25peC1jb25maWciLAogICAgICB9LAogICAgICB0YWdzOiBbIm5peG9zIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJOb3ZlbWJlciA3IDIwMjQiKSwKICAgIH0sCiAgICB7CiAgICAgIHNsdWc6ICJ0b3VjYS5udmltIiwKICAgICAgdGl0bGU6ICJ0b3VjYS5udmltIiwKICAgICAgZGVzY3JpcHRpb246ICJ1c2UgdGhpcyBuZW92aW0gY29uZmlnLCBpJ20gZGFyaW5nIHlvdSA6KSAiLAogICAgICBpbWFnZTogdG91Y2FOdmltLAogICAgICBpbWFnZUFsdDogIlBpeGVsLWFydCB0b3VjYW4gZGlzcGxheWVkIGJ5IHRvdWNhLm52aW0iLAogICAgICB0ZWNobm9sb2dpZXM6IFsiTml4IiwgIk5lb3ZpbSJdLAogICAgICBsaW5rOiB7CiAgICAgICAgZ2l0aHViOiAiaHR0cHM6Ly9naXRodWIuY29tL2VsaWphaDYyOS90b3VjYS5udmltIiwKICAgICAgfSwKICAgICAgdGFnczogWyJuaXhvcyIsICJudmltIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJBdWd1c3QgMjEgMjAyNSIpLAogICAgfSwKICBdLAogIG1sOiBbCiAgICB7CiAgICAgIHNsdWc6ICJkaWZmbWF0aC1ydXN0IiwKICAgICAgdGl0bGU6ICJEaWZmTWF0aCBpbiBSdXN0IiwKICAgICAgZGVzY3JpcHRpb246CiAgICAgICAgIlR5cGUgTGFUZVgsIGdldCBwZW4gc3Ryb2tlcyB5b3UgY2FuIGRyYXcgYXMgYW4gU1ZHLiBJIHBvcnRlZCB0aGUgRGlmZk1hdGggaGFuZHdyaXRpbmcgcGlwZWxpbmUgdG8gUnVzdCBhbmQgc2V0IHVwIHRyYWluaW5nIG9uIGFuIEFNRCBHUFUgd2l0aCBST0NtLiIsCiAgICAgIHRlY2hub2xvZ2llczogWyJSdXN0IiwgIlJPQ20iLCAiTGliVG9yY2giLCAiRGlmZnVzaW9uIG1vZGVscyJdLAogICAgICBsaW5rOiB7CiAgICAgICAgZ2l0aHViOiAiaHR0cHM6Ly9naXRodWIuY29tL2VsaWphaDYyOS9ub3RhYmlsaXR5LXNraWxsIiwKICAgICAgfSwKICAgICAgdGFnczogWyJoYW5kd3JpdGluZyIsICJtYWNoaW5lLWxlYXJuaW5nIl0sCiAgICAgIGRhdGU6IG5ldyBEYXRlKCJOb3ZlbWJlciAzMCAyMDI2IiksCiAgICB9LAogICAgewogICAgICBzbHVnOiAic29uYWkiLAogICAgICB0aXRsZTogInNvbmFpIiwKICAgICAgZGVzY3JpcHRpb246CiAgICAgICAgIlJ1c3QtYmFzZWQgQUkgdGV4dCBkZXRlY3Rpb24gbW9kZWwgdHJhaW5lZCBvbiBIYWNrY2x1YmJlcnMnIGRldmxvZ3MiLAogICAgICBpbWFnZTogc29uYWksCiAgICAgIHRlY2hub2xvZ2llczogWyJSdXN0IiwgIkFJIiwgIk1MIERldGVjdGlvbiJdLAogICAgICBsaW5rOiB7CiAgICAgICAgZ2l0aHViOiAiaHR0cHM6Ly9naXRodWIuY29tL2VsaWphaDYyOS9ob3ctbXVjaC1vZi1zb20taXMtYWkiLAogICAgICAgIGxpdmU6ICJodHRwczovL3NvbmFpLmVsaS5iZXN0IiwKICAgICAgfSwKICAgICAgdGFnczogWyJhaSIsICJtbCJdLAogICAgICBkYXRlOiBuZXcgRGF0ZSgiSnVseSAyNyAyMDI1IiksCiAgICB9LAogIF0sCn07Cg==
+import type { StaticImageData } from "next/image";
+import esp32Gpt from "../images/esp32-gpt-preview.png";
+import facts from "../images/facts.png";
+import flavortownCatppucin from "../images/flavortown-catppuccin.png";
+import flippy from "../images/flippy.png";
+import hackaiFrontend from "../images/hackai-frontend.png";
+import jamrf from "../images/jamrf-preview.png";
+import mogged from "../images/mogged.webp";
+import musee from "../images/musee.png";
+import nixos from "../images/nixos.png";
+import pvbc from "../images/pvbc.png";
+import redditlang from "../images/redditlang.png";
+import sonai from "../images/sonai.png";
+import theChair from "../images/the-chair.png";
+import toucaNvim from "../images/touca-nvim.png";
+import ttfu from "../images/ttfu.png";
+import web2050 from "../images/web2050.png";
+
+export interface Project {
+  slug: string;
+  title: string;
+  description: string;
+  image?: StaticImageData;
+  imageAlt?: string;
+  technologies: string[];
+  link: {
+    github: string;
+    live?: string;
+  };
+  tags: string[];
+  date: Date;
+}
+
+export const projects: Record<
+  "web" | "hardware" | "ml" | "systems" | "nix",
+  Project[]
+> = {
+  web: [
+    {
+      slug: "inferno",
+      title: "Inferno",
+      description:
+        "I built an illustrated reader for Dante’s Inferno. All 34 cantos pair Mandelbaum’s verse with a plain-English retelling. The notes wait until after the reveal.",
+      technologies: ["TypeScript", "Next.js"],
+      link: {
+        github: "https://github.com/elijah629/inferno",
+        live: "https://inferno.eli.best",
+      },
+      tags: ["web-app", "reading"],
+      date: new Date("December 1 2026"),
+    },
+    {
+      slug: "mogged",
+      title: "mogged",
+      description:
+        "A privacy-first, on-device facial analysis experiment built from reverse-engineered Omoggle and Mogwars scoring. A custom multi-view pipeline adds 3D face reconstruction and skin-texture metrics; Stardance records 10 hours across two devlogs.",
+      image: mogged,
+      imageAlt: "Mogged face-analysis interface from Eli's Stardance devlog",
+      technologies: ["TypeScript", "Next.js", "Computer vision"],
+      link: {
+        github: "https://github.com/elijah629/mogged",
+        live: "https://stardance.hackclub.com/projects/22090",
+      },
+      tags: ["reverse-engineering", "stardance"],
+      date: new Date("July 3 2026"),
+    },
+    {
+      slug: "classroom-mcp",
+      title: "Google Classroom MCP",
+      description:
+        "I built a Google Classroom MCP so an agent can answer what’s due, what I’ve turned in, and where the original files are. The important bit: if a course couldn’t be checked, the tool says so instead of telling me I have nothing due.",
+      technologies: ["TypeScript", "Next.js", "Google OAuth", "MCP"],
+      link: {
+        github: "https://github.com/elijah629/classroom-mcp",
+      },
+      tags: ["developer-tools", "education"],
+      date: new Date("October 12 2026"),
+    },
+    {
+      slug: "flavortown-catppuccin",
+      title: "Flavortown Catppuccin",
+      description: "Catppuccin theme for hackclub/flavortown!",
+      image: flavortownCatppucin,
+      technologies: ["less", "css"],
+      link: {
+        github: "https://github.com/elijah629/flavortown-catppuccin",
+        live: "https://userstyles.world/style/25744/flavortown-catppuccin",
+      },
+      tags: ["userstyle", "hackclub"],
+      date: new Date("December 22 2025"),
+    },
+    {
+      slug: "hackai-frontend",
+      title: "HackAI Frontend",
+      description: "BYOK Chat Frontend for hackclub/ai",
+      image: hackaiFrontend,
+      technologies: ["LLMs", "Hackclub", "Next.JS"],
+      link: {
+        github: "https://github.com/elijah629/hackai-frontend",
+        live: "https://ai.eli.best",
+      },
+      tags: ["ai", "hackclub", "frontend"],
+      date: new Date("November 23 2025"),
+    },
+    {
+      slug: "web2050",
+      title: "web2050",
+      description: "The internet, except everything was vibecoded.",
+      image: web2050,
+      technologies: ["Rust", "LLMs", "Hackclub"],
+      link: {
+        github: "https://github.com/elijah629/web2050",
+        // live: "https://ai.dino.icu",
+      },
+      tags: ["backend", "streaming", "ai"],
+      date: new Date("August 25 2025"),
+    },
+    {
+      slug: "ttfu",
+      title: "Tic-Tac-Fuck-You",
+      description: "Tic Tac Toe, but the AI hates you",
+      image: ttfu,
+      technologies: ["Next.js", "LLMs", "TailwindCSS"],
+      link: {
+        github: "https://github.com/elijah629/tic-tac-fuck-you",
+        live: "https://ttfu.eli.best",
+      },
+      tags: ["web-game", "balatro-inspired", "PvE"],
+      date: new Date("June 29 2025"),
+    },
+    {
+      slug: "pvbc",
+      title: "PVBC",
+      description:
+        'pvbc, or "Page View Badge Counter" is a little API which gives a shields.io-esq badge with a page view count!',
+      image: pvbc,
+      technologies: ["Rust", "Server", "shields.io"],
+      link: {
+        github: "https://github.com/elijah629/pvbc",
+        live: "https://pvbc.eli.best",
+      },
+      tags: ["backend", "utilities"],
+      date: new Date("August 7 2025"),
+    },
+    {
+      slug: "facts",
+      title: "Facts",
+      description:
+        "I built a custom frontend for FACTS that keeps a grade history instead of replacing the last report. It saves the last observed grades for each term and lets you look back at what changed across terms and school years.",
+      image: facts,
+      technologies: ["Next.js", "Shadcn", "TailwindCSS"],
+      link: {
+        github: "https://github.com/elijah629/facts",
+        live: "https://facts.eli.best",
+      },
+      tags: ["web-app", "school"],
+      date: new Date("Feb 28 2025"),
+    },
+    {
+      slug: "mla9-citation-machine",
+      title: "MLA9 Citation Machine",
+      description:
+        "Paste a URL, get an MLA 9 citation. I ported my old citation tool to Next.js and made it compare metadata from several sources. The model only steps in when those sources disagree.",
+      technologies: ["TypeScript", "Next.js", "AI SDK"],
+      link: {
+        github: "https://github.com/elijah629/citation",
+      },
+      tags: ["utilities", "web-app"],
+      date: new Date("December 18 2025"),
+    },
+  ],
+  hardware: [
+    {
+      slug: "the-chair",
+      title: "The Chair",
+      description:
+        "A rideable VEX V5 chair with an eight-motor differential drive, custom CAD mounts, three-Brain serial networking, calibrated steering and throttle, live telemetry, and fault-safe controls. Twelve public devlogs; 34 hours logged.",
+      image: theChair,
+      technologies: ["VEX V5", "CAD", "3D printing", "Controls"],
+      link: {
+        github: "https://github.com/gmhs-robotics/the-chair",
+        live: "https://stardance.hackclub.com/projects/4170",
+      },
+      tags: ["mechatronics", "stardance", "super-star"],
+      date: new Date("June 2 2026"),
+    },
+    {
+      slug: "flippy",
+      title: "Flippy",
+      description: "Flipper Zero firmware and remote archive management",
+      image: flippy,
+      technologies: ["Rust", "USB CDC-Serial"],
+      link: {
+        github: "https://github.com/elijah629/flippy",
+      },
+      tags: ["desktop", "flipper-zero"],
+      date: new Date("June 22 2025"),
+    },
+    {
+      slug: "jamrf",
+      title: "jamRF",
+      description: "Compact Sub-GHz Jammer for Flipper Zero ",
+      image: jamrf,
+      imageAlt: "GitHub repository preview for the jamRF hardware project",
+      technologies: ["C", "Sub-GHz"],
+      link: {
+        github: "https://github.com/elijah629/jamrf",
+      },
+      tags: ["jamming", "flipper-zero"],
+      date: new Date("April 11 2025"),
+    },
+    {
+      slug: "esp32-gpt",
+      title: "ESP32-GPT",
+      description: "AI on a TI-84 CE Plus calculator",
+      image: esp32Gpt,
+      imageAlt: "GitHub repository preview for ESP32-GPT",
+      technologies: ["esp32", "C++"],
+      link: {
+        github: "https://github.com/elijah629/esp32-gpt",
+      },
+      tags: ["ai", "cool-hw"],
+      date: new Date("September 25 2025"),
+    },
+  ],
+  systems: [
+    {
+      slug: "notability-agentic-sync",
+      title: "Notability MCP",
+      description:
+        "I wanted to search my Notability backups without giving up the original files. The rewrite renders and transcribes notes locally, and adds an MCP server that can turn English and LaTeX into editable pen strokes.",
+      technologies: ["Rust", "macOS", "WebDAV", "MCP"],
+      link: {
+        github: "https://github.com/elijah629/notability-mcp",
+      },
+      tags: ["handwriting", "automation"],
+      date: new Date("November 30 2026"),
+    },
+    {
+      slug: "musee",
+      title: "musee",
+      description:
+        "Rust CLI for home music-server management and cleanup; tracked as a Stardance project.",
+      image: musee,
+      imageAlt: "GitHub repository preview for the musee music CLI",
+      technologies: ["Rust", "CLI", "Music server"],
+      link: {
+        github: "https://github.com/elijah629/musee",
+        live: "https://stardance.hackclub.com/projects/22089",
+      },
+      tags: ["systems", "stardance"],
+      date: new Date("April 22 2026"),
+    },
+    {
+      slug: "redditlang",
+      title: "Redditlang",
+      description:
+        "Meme programming language / LLVM compiler in Rust. I abandoned it for a year because loops hurt, then came back and made them work.",
+      image: redditlang,
+      imageAlt: "Redditlang programming language logo",
+      technologies: ["Rust", "LLVM", "Compiler"],
+      link: {
+        github: "https://github.com/elijah629/redditlang",
+      },
+      tags: ["compiler", "language", "rust"],
+      date: new Date("May 2 2026"),
+    },
+  ],
+  nix: [
+    {
+      slug: "nix-config",
+      title: "NixOS Configuration",
+      description: "my nix config. hype(r)?",
+      image: nixos,
+      imageAlt: "Official NixOS snowflake logo",
+      technologies: ["Nix"],
+      link: {
+        github: "https://github.com/elijah629/nix-config",
+      },
+      tags: ["nixos"],
+      date: new Date("November 7 2024"),
+    },
+    {
+      slug: "touca.nvim",
+      title: "touca.nvim",
+      description: "use this neovim config, i'm daring you :) ",
+      image: toucaNvim,
+      imageAlt: "Pixel-art toucan displayed by touca.nvim",
+      technologies: ["Nix", "Neovim"],
+      link: {
+        github: "https://github.com/elijah629/touca.nvim",
+      },
+      tags: ["nixos", "nvim"],
+      date: new Date("August 21 2025"),
+    },
+  ],
+  ml: [
+    {
+      slug: "diffmath-rust",
+      title: "DiffMath in Rust",
+      description:
+        "Type LaTeX, get pen strokes you can draw as an SVG. I ported the DiffMath handwriting pipeline to Rust and set up training on an AMD GPU with ROCm.",
+      technologies: ["Rust", "ROCm", "LibTorch", "Diffusion models"],
+      link: {
+        github: "https://github.com/elijah629/notability-skill",
+      },
+      tags: ["handwriting", "machine-learning"],
+      date: new Date("November 30 2026"),
+    },
+    {
+      slug: "sonai",
+      title: "sonai",
+      description:
+        "Rust-based AI text detection model trained on Hackclubbers' devlogs",
+      image: sonai,
+      technologies: ["Rust", "AI", "ML Detection"],
+      link: {
+        github: "https://github.com/elijah629/how-much-of-som-is-ai",
+        live: "https://sonai.eli.best",
+      },
+      tags: ["ai", "ml"],
+      date: new Date("July 27 2025"),
+    },
+  ],
+};
