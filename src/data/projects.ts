@@ -225,6 +225,18 @@ export const projects: Record<
   ],
   systems: [
     {
+      slug: "numworks-ui",
+      title: "NumWorks UI",
+      description:
+        "I built a Rust UI toolkit for NumWorks calculators running Epsilon. It draws menus and editable fractions, exponents, and radicals without a heap allocator. A separate Rust crate wraps the public EADK for display and keyboard input.",
+      technologies: ["Rust", "Epsilon", "embedded-graphics", "embedded-layout"],
+      link: {
+        github: "https://github.com/elijah629/numworks-ui",
+      },
+      tags: ["embedded", "ui-toolkit"],
+      date: new Date("December 7 2026"),
+    },
+    {
       slug: "notability-agentic-sync",
       title: "Notability MCP",
       description:
